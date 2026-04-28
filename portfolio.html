@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Waleed Nasir | Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+    <div class="container nav">
+
+        <div class="logo">Waleed Nasir<span>.</span></div>
+
+        <div class="menu-toggle" id="menu-toggle">☰</div>
+
+        <ul class="nav-links" id="nav-links">
+            <li><a class="nav-btn" href="#home">Home</a></li>
+            <li><a class="nav-btn" href="#work">Work</a></li>
+            <li><a class="nav-btn" href="#about">About</a></li>
+            <li><a class="nav-btn nav-cta" href="#contact">Contact</a></li>
+        </ul>
+
+    </div>
+</header>
+
+<!-- HERO -->
+<section id="home" class="hero">
+    <div class="container hero-grid">
+
+        <!-- TEXT -->
+        <div class="hero-text">
+
+            <span class="badge">Available for Freelance</span>
+
+            <h1>Hi, I'm <span>Waleed Nasir</span></h1>
+
+            <p>
+                I build modern, scalable, and high-performance web applications
+                using clean UI and strong backend logic.
+            </p>
+
+            <!-- BUTTONS -->
+            <div class="hero-buttons">
+
+                <a href="#work" class="btn primary">View Projects</a>
+
+                <!-- CV DOWNLOAD BUTTON -->
+                <a href="cv.pdf" download class="btn secondary">
+                    Download CV
+                </a>
+
+            </div>
+        </div>
+
+        <!-- PROFILE -->
+        <div class="profile-card">
+
+            <div class="profile-glow">
+                <img src="profile.jpeg" alt="profile">
+            </div>
+
+            <h3>Web Developer</h3>
+            <p>PHP • Laravel • Frontend</p>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- WORK -->
+<section id="work" class="section">
+    <div class="container">
+
+        <h2 class="title">Selected Work</h2>
+
+        <div class="grid">
+
+            <!-- PROJECT 1 -->
+            <div class="card project-card">
+                <img src="hso.jpeg" alt="project">
+                <h3>Hospital system</h3>
+                <p>A web based Hospital system build to specify patient records appointments and healthcare management .</p>
+            </div>
+
+            <!-- PROJECT 2 -->
+            <div class="card project-card">
+                <img src="quizz.jpeg" alt="project">
+                <h3>Quiz System</h3>
+                <p>Interactive quiz platform with scoring system.</p>
+            </div>
+
+            <!-- PROJECT 3 -->
+            <div class="card project-card">
+                <img src="game.jpeg" alt="project">
+                <h3>Tournament System</h3>
+                <p>Automated gaming tournament platform.</p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+<!-- ABOUT -->
+<section id="about" class="section">
+    <div class="container">
+
+        <h2 class="title">About Me</h2>
+
+        <p class="about-text">
+            I am a passionate web developer focused on building modern,
+            scalable, and user-friendly applications using Laravel, PHP,
+            and frontend technologies. I love clean UI design and performance.
+        </p>
+
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+    <div class="container">
+
+        <h2 class="title">Contact</h2>
+
+        <div class="contact-box">
+            <a href="wk556642@gmail.com" class="btn primary">
+                Send Email
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Waleed Nasir. All Rights Reserved.</p>
+</footer>
+
+<!-- MOBILE MENU SCRIPT -->
+<script>
+document.getElementById("menu-toggle").onclick = () => {
+    document.getElementById("nav-links").classList.toggle("active");
+};
+</script>
+
+</body>
+</html>
